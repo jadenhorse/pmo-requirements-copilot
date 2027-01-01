@@ -4,7 +4,7 @@
 
 Evidence-first requirements copilot for product managers. Turns an intake into a traceable PRD draft, UX recommendations and acceptance scenarios, using local Wiki and authorized collaboration exports.
 
-> **MVP / 演示边界**：纯 Python、离线词项检索和可解释工作流，不调用大模型；飞书、钉钉默认采用本地归一化导出适配器与合成样例，另有授权只读导入实现及模拟测试，尚未完成真实线上 API 验证。所有产出均需人工确认；不自动审批、修改知识库或发送消息。
+> **MVP / 演示边界**：纯 Python、离线词项检索和可解释工作流，不调用大模型；飞书、钉钉默认采用本地归一化导出适配器与合成样例，另有授权只读导入实现及模拟测试，尚未完成真实线上 API 验证。所有产出均需人工确认；不自动审批或修改知识库；默认核心不外发。可选企业聊天机器人仅对授权的当前消息回复。
 
 ## 快速体验 / Quick start
 
@@ -43,7 +43,7 @@ CLI / 无界面：
         -> human sign-off (external to system)
 
 - Every source excerpt links back to exact lines and a content hash; hash is for reproducibility and does not authenticate provenance.
-- No model-generated claims or remote calls in the default workflow; no write-back or implied approval. Source text is treated as data; a basic warning filters obvious instructions, not a comprehensive security classifier.
+- No model-generated claims or remote calls in the default workflow; no write-back or implied approval; optional chat adapters reply only to explicitly allowlisted incoming messages. Source text is treated as data; a basic warning filters obvious instructions, not a comprehensive security classifier.
 - Each process loads one workspace; mismatched export/document workspace and duplicate source IDs are rejected. This is not multi-tenant production authentication or per-record ACL enforcement.
 - Browser server is local loopback only. No external scripts, no access logs, cross-origin requests refused. Do not expose via public tunnels.
 - Real enterprise connector verification, ACL validation and change synchronization remain future work. Optional model callable and authorized import adapters are implemented but not provider-live-tested.
@@ -97,3 +97,7 @@ Synthetic case: status filters score 210, timeout reminders score 90; automated 
 ### Optional authorized connector imports (not live-verified)
 
 The core remains offline by default. Optional read-only Feishu and DingTalk import adapter code is provided and tested with mock contracts, not real enterprise credentials or API calls. Only authorized/allowlisted documents should be fetched; see docs/LIVE_IMPORT.md for the configuration and security boundaries. Do not claim actual enterprise integration until real permissions and end-to-end provider tests pass.
+
+## v0.3 — Enterprise bot gateways / 飞书与钉钉开放平台机器人
+
+Optional enterprise self-built app bots: Feishu persistent connection and DingTalk Stream, conversation-specific replies with explicit tenant/chat/sender allowlist and durable deduplication. Use `/ask`, `/review`, `/prd`, `/ui`, `/accept` and `/ops` in a test chat. No public inbound webhook or paid model needed by the default core. Provision credentials separately; actual tenant deployment is not yet tested. See [enterprise bot setup](docs/BOTS.md) and synthetic [route configuration](demo/bot_routes.example.json).
