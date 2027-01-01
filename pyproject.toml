@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmo-requirements-copilot"
+version = "0.2.0"
+description = "Evidence-first business requirements and acceptance planning for PMO"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+pm-agent = "pm_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["pm_agent*"]

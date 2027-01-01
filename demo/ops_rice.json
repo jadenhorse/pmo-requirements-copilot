@@ -1,0 +1,4 @@
+{"mode":"rice","period":"一个月","reach_unit":"去重活跃用户","effort_unit":"人月","candidates":[
+{"id":"D1","title":"状态筛选","reach":150,"impact":2,"confidence_pct":70,"effort":1,"reach_basis":"合成样本，非真实用户","impact_basis":"演示评分","confidence_basis":"演示估计","effort_basis":"合成估计"},
+{"id":"D2","title":"超时提醒","reach":90,"impact":3,"confidence_pct":50,"effort":1.5,"reach_basis":"合成样本","impact_basis":"演示评分","confidence_basis":"演示估计","effort_basis":"演示估计"},
+{"id":"D3","title":"自动审批","impact":3,"effort":3}]}

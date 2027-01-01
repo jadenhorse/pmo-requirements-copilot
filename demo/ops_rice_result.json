@@ -1,0 +1,67 @@
+{
+  "workflow": "rice_prioritization",
+  "status": "HUMAN_REVIEW_REQUIRED",
+  "units": {
+    "period": "一个月",
+    "reach_unit": "去重活跃用户",
+    "effort_unit": "人月"
+  },
+  "ranked": [
+    {
+      "id": "D1",
+      "title": "状态筛选",
+      "status": "PROPOSED",
+      "inputs": {
+        "reach": "150",
+        "impact": "2",
+        "confidence_pct": "70",
+        "effort": "1"
+      },
+      "basis": {
+        "reach_basis": "合成样本，非真实用户",
+        "impact_basis": "演示评分",
+        "confidence_basis": "演示估计",
+        "effort_basis": "合成估计"
+      },
+      "score": "210.0000",
+      "formula": "150 × 2 × (70/100) ÷ 1",
+      "rank": 1
+    },
+    {
+      "id": "D2",
+      "title": "超时提醒",
+      "status": "PROPOSED",
+      "inputs": {
+        "reach": "90",
+        "impact": "3",
+        "confidence_pct": "50",
+        "effort": "1.5"
+      },
+      "basis": {
+        "reach_basis": "合成样本",
+        "impact_basis": "演示评分",
+        "confidence_basis": "演示估计",
+        "effort_basis": "演示估计"
+      },
+      "score": "90.0000",
+      "formula": "90 × 3 × (50/100) ÷ 1.5",
+      "rank": 2
+    }
+  ],
+  "unscored": [
+    {
+      "id": "D3",
+      "title": "自动审批",
+      "status": "UNSCORED",
+      "missing": [
+        "reach",
+        "confidence_pct",
+        "reach_basis",
+        "impact_basis",
+        "confidence_basis",
+        "effort_basis"
+      ]
+    }
+  ],
+  "note": "Scores are based solely on supplied assumptions; ties remain ties. Dependencies, compliance and strategy may override rank."
+}

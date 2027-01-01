@@ -1,0 +1,65 @@
+{
+  "workflow": "change_impact",
+  "status": "HUMAN_REVIEW_REQUIRED",
+  "workspace": "demo",
+  "baseline_sha256": "6a3053ad33c8830845a206e863fe2f65591593ef836e181355e03f7f66d33362",
+  "new_sha256": "ec2d27e6d40606ddca9c9d825ec2c8e476225c2280c6da0a2aa236299b836eff",
+  "changes": {
+    "requirements": {
+      "added": [],
+      "removed": [],
+      "modified": [
+        {
+          "id": "P01",
+          "fields": [
+            "proposal"
+          ]
+        },
+        {
+          "id": "P06",
+          "fields": [
+            "proposal"
+          ]
+        }
+      ]
+    },
+    "ui_recommendations": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "acceptance_tests": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  },
+  "impacted_requirements": [
+    "P01",
+    "P06"
+  ],
+  "impacted_ui": [
+    "UI01",
+    "UI05"
+  ],
+  "regression_cases": [
+    {
+      "id": "AT01",
+      "status": "RERUN_REQUIRED"
+    },
+    {
+      "id": "AT03",
+      "status": "RERUN_REQUIRED"
+    },
+    {
+      "id": "AT07",
+      "status": "RERUN_REQUIRED"
+    },
+    {
+      "id": "AT08",
+      "status": "RERUN_REQUIRED"
+    }
+  ],
+  "requirements_without_direct_acceptance": [],
+  "note": "Structural diff, not semantic equivalence or test execution. Human review and regression execution remain pending."
+}

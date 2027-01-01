@@ -1,0 +1,4 @@
+{"mode":"metrics","spec":{"events":[
+{"event":"approval_filter_applied","trigger":"用户提交列表筛选","source":"审批列表服务端日志","identity":"脱敏业务用户键","dedupe_key":"request_id","validation":"确认一次有效筛选只记一次","properties":[{"name":"status_filter","type":"string","required":true,"classification":"internal"},{"name":"request_id","type":"string","required":true,"classification":"internal"}]},
+{"event":"approval_list_opened","trigger":"成功加载审批列表","source":"审批列表服务端日志","identity":"脱敏业务用户键","dedupe_key":"request_id","validation":"页面成功加载后产生","properties":[{"name":"request_id","type":"string","required":true,"classification":"internal"}]}],
+"metrics":[{"id":"M1","name":"筛选使用率","numerator":"有筛选操作的去重有效用户","denominator":"打开列表的去重有效用户","population":"具备审批列表查看权限的用户","window":"自然周","unit":"比例","source":"两个服务端事件，按脱敏用户键与周对账","validation":"抽样核对用户事件、去重、无权限过滤及分母为零","guardrail":"记录筛选失败率；阈值待确认","owner":"虚构业务负责人","events":["approval_filter_applied","approval_list_opened"],"target":null}]}}

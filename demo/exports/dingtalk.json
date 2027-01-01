@@ -1,0 +1,13 @@
+{
+  "workspace": "demo",
+  "provider": "dingtalk",
+  "documents": [
+    {
+      "id": "chat-01",
+      "title": "虚构钉钉：审批通知讨论",
+      "text": "# 审批通知\n需求方建议审批超时提醒；目前人工催办。\n消息发送频率、免打扰时间、超时定义尚待业务确认。\n通知失败要保留日志，重试避免重复打扰。",
+      "locator": "dingtalk://demo/chat-01",
+      "version": "synthetic-v1"
+    }
+  ]
+}

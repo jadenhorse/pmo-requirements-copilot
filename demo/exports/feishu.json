@@ -1,0 +1,13 @@
+{
+  "workspace": "demo",
+  "provider": "feishu",
+  "documents": [
+    {
+      "id": "wiki-01",
+      "title": "虚构飞书 Wiki：采购需求沟通记录",
+      "text": "# 采购审批需求\n申请人希望按状态筛查待办；审批人希望快速了解等待时间。\n运营提出先验证列表筛选是否可减少无效搜索；未形成正式需求签核。\n验收需要记录角色权限与相同筛选条件下的条数一致性。",
+      "locator": "feishu://demo/wiki-01",
+      "version": "synthetic-v1"
+    }
+  ]
+}
